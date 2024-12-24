@@ -13,4 +13,3 @@ The following libraries are used:
 * [Delta Hexadecimal Swing Library](https://mvnrepository.com/artifact/org.exbin.deltahex/deltahex-swing)
 * [RSyntaxTextArea](https://github.com/bobbylight/RSyntaxTextArea)
 * [JSON In Java](https://mvnrepository.com/artifact/org.json/json)
-* [Apache Commons Lang](https://mvnrepository.com/artifact/org.apache.commons/commons-lang3)
